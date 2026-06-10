@@ -1,115 +1,388 @@
-# Selenium Advanced Framework
+# 🚀 Single HTML Report for Selenium
 
-## Overview
-This project is a robust Selenium-based test automation framework designed for advanced web application testing. It leverages Java, TestNG, and Maven, and supports features like data-driven testing, custom reporting, and modular page object design.
+A lightweight and reusable Selenium reporting framework that generates a **single consolidated HTML report** with screenshots, execution details, pass/fail status, execution summary, and detailed logs.
 
-## Features
-- **Page Object Model (POM):** Organized page classes for maintainable tests.
-- **Data-Driven Testing:** Uses external data sources for flexible test scenarios.
-- **Custom Reporting:** Generates detailed HTML reports with screenshots.
-- **TestNG Integration:** Supports parallel execution, grouping, and test configuration.
-- **Reusable Utilities:** Includes helper classes for reporting, data handling, and locators.
+---
 
-## Project Structure
-```
-pom.xml                # Maven build configuration
-testng.xml             # TestNG suite configuration
-data/                  # Test data files
-reports/               # Generated test reports
-src/
-  main/java/com/leafBot/
-    locators/          # Locator definitions
-    pages/             # Page object classes
-    selenium/api/      # Selenium API wrappers
-    testcases/         # Test case implementations
-    testng/            # TestNG customizations
-    utils/             # Utility classes
-  test/java/           # Test source files
-target/                # Build output
-```
+## 📖 Overview
 
-## Setup Instructions
-1. **Prerequisites:**
-   - Java JDK 8 or above
-   - Maven
-   - ChromeDriver/other browser drivers
+Single HTML Report for Selenium is a custom reporting framework designed to simplify test execution reporting by generating a **single, easy-to-share HTML report**.
 
-2. **Clone the Repository:**
-   ```bash
-   git clone <repo-url>
-   ```
+The framework integrates seamlessly with Selenium WebDriver and TestNG, capturing test execution details, screenshots, timestamps, and execution metrics in a centralized report.
 
-3. **Install Dependencies:**
-   Maven will handle dependencies via `pom.xml`.
-   ```bash
-   mvn clean install
-   ```
+### Key Benefits
 
-4. **Configure TestNG:**
-   Edit `testng.xml` to specify test suites, groups, and parameters.
+* Single report file for the entire execution
+* Easy sharing among QA, Developers, and Stakeholders
+* Screenshot integration for failed steps
+* Detailed execution logs
+* Lightweight and customizable
+* Simple integration into existing Selenium frameworks
 
-5. **Add Test Data:**
-   Place your data files in the `data/` directory.
+---
 
-## Running Tests
-- **Via Maven:**
-  ```bash
-  mvn test
-  ```
-- **Via TestNG:**
-  Run from IDE or use:
-  ```bash
-  mvn test -DsuiteXmlFile=testng.xml
-  ```
+## ✨ Features
 
-## Reports
-- HTML reports are generated in the `reports/` and `test-output/` directories after test execution.
-- Screenshots for failed steps are saved in the `images/` subfolders.
+* ✅ Single HTML Report Generation
+* ✅ Pass / Fail / Skip Statistics
+* ✅ Screenshot Capture on Failure
+* ✅ Execution Time Tracking
+* ✅ Detailed Step Logging
+* ✅ TestNG Integration
+* ✅ Selenium WebDriver Support
+* ✅ Maven Project Structure
+* ✅ Customizable Report Layout
+* ✅ Reusable Reporting Utilities
 
-## Key Classes
-- `LoginPage.java`: Implements login page actions.
-- `DataLibrary.java`: Handles test data operations.
-- `Reporter.java`: Manages custom reporting.
-- `Locator.java`: Centralizes element locators.
+---
 
-## Customization
-- Add new page classes in `pages/`.
-- Create new test cases in `testcases/`.
-- Extend utilities in `utils/`.
+## 🛠️ Technology Stack
 
-## Troubleshooting
-- Ensure browser drivers are compatible and available in PATH.
-- Check `pom.xml` for dependency issues.
-- Review logs and reports in `reports/` and `test-output/` for errors.
+| Technology         | Purpose                  |
+| ------------------ | ------------------------ |
+| Java               | Programming Language     |
+| Selenium WebDriver | Browser Automation       |
+| TestNG             | Test Execution Framework |
+| Maven              | Dependency Management    |
+| HTML/CSS           | Report UI                |
+| Apache POI         | Test Data Management     |
 
-## License
-Specify your license here (e.g., MIT, Apache 2.0).
+---
 
-## Author
-Add your name and contact information here.
+## 📂 Project Structure
 
-## Architecture Diagram
-
-Below is a visual representation of the Selenium Advanced Framework architecture:
-
-```mermaid
-graph TD
-   A[User/TestNG] --> B[Main Test Runner]
-   B --> C[Page Objects]
-   C --> D[Locators]
-   B --> E[Utils]
-   B --> F[Reporter]
-   B --> G[DataLibrary]
-   B --> H[Selenium API]
-   F --> I[Reports/Images]
-   G --> J[Data Files]
-   B --> K[Target/Test Output]
-   K --> L[HTML Reports]
-   K --> M[JUnit Reports]
-   K --> N[Logs]
-   B --> O[Browser Drivers]
-   O --> P[Web Browser]
+```text
+SingleHtMLReport_Selenium
+│
+├── pom.xml
+├── testng.xml
+├── README.md
+│
+├── reports/
+│   └── Generated HTML Reports
+│
+├── screenshots/
+│   └── Failure Screenshots
+│
+├── src/
+│   ├── main/
+│   │   └── java/
+│   │       └── com/
+│   │           └── leafBot/
+│   │               ├── locators/
+│   │               ├── pages/
+│   │               ├── selenium/
+│   │               ├── testcases/
+│   │               ├── testng/
+│   │               └── utils/
+│   │
+│   └── test/
+│       └── java/
+│
+└── target/
 ```
 
 ---
-For detailed documentation, refer to comments in source files and the generated reports.
+
+## ⚙️ Prerequisites
+
+Before running the project, install the following:
+
+### Software Requirements
+
+* Java JDK 8 or Higher
+* Maven
+* Chrome Browser
+* ChromeDriver
+* Eclipse or IntelliJ IDEA
+
+### Verify Installation
+
+```bash
+java -version
+mvn -version
+```
+
+---
+
+## 🔧 Installation
+
+### Clone Repository
+
+```bash
+git clone https://github.com/Vinothkumar-SV/SingleHtMLReport_Selenium.git
+```
+
+### Navigate to Project
+
+```bash
+cd SingleHtMLReport_Selenium
+```
+
+### Install Dependencies
+
+```bash
+mvn clean install
+```
+
+---
+
+## ▶️ Running Tests
+
+### Execute Entire Test Suite
+
+```bash
+mvn test
+```
+
+### Execute Using TestNG XML
+
+```bash
+mvn test -DsuiteXmlFile=testng.xml
+```
+
+### Execute from IDE
+
+1. Open project in Eclipse/IntelliJ
+2. Right click on testng.xml
+3. Select Run As → TestNG Suite
+
+---
+
+## 📊 Report Generation
+
+Once execution completes, reports are generated automatically.
+
+### Report Location
+
+```text
+/reports
+```
+
+### Screenshot Location
+
+```text
+/screenshots
+```
+
+### Report Includes
+
+* Execution Summary
+* Total Test Count
+* Passed Tests
+* Failed Tests
+* Skipped Tests
+* Execution Duration
+* Failure Screenshots
+* Detailed Logs
+* Test Timestamps
+
+---
+
+## 🏗️ Framework Architecture
+
+```mermaid
+flowchart LR
+
+A[TestNG Suite Execution]
+--> B[Test Cases]
+
+B --> C[Page Object Model]
+
+C --> D[Locators]
+
+B --> E[Selenium WebDriver]
+
+E --> F[Browser]
+
+B --> G[Utility Classes]
+
+G --> H[Data Reader]
+
+G --> I[Common Utilities]
+
+B --> J[Report Manager]
+
+J --> K[Capture Logs]
+
+J --> L[Capture Screenshots]
+
+K --> M[Single HTML Report]
+
+L --> M
+
+M --> N[Execution Dashboard]
+
+N --> O[Pass Count]
+
+N --> P[Fail Count]
+
+N --> Q[Skip Count]
+
+N --> R[Execution Duration]
+```
+
+---
+
+## 🔄 Execution Workflow
+
+```mermaid
+flowchart TD
+
+A[Start Execution]
+--> B[Load Test Data]
+
+B --> C[Initialize Browser]
+
+C --> D[Execute Selenium Steps]
+
+D --> E{Execution Status}
+
+E -->|Pass| F[Log Success]
+
+E -->|Fail| G[Capture Screenshot]
+
+G --> H[Log Failure]
+
+F --> I[Generate HTML Report]
+
+H --> I
+
+I --> J[Publish Single HTML Report]
+```
+
+---
+
+## 🧩 Integration Guide
+
+### Step 1
+
+Initialize report before suite execution.
+
+```java
+@BeforeSuite
+public void startReport() {
+    Reporter.startReport();
+}
+```
+
+### Step 2
+
+Log execution details during test execution.
+
+```java
+reportStep("Login Successful", "PASS");
+```
+
+### Step 3
+
+Capture screenshots on failure.
+
+```java
+takeSnap();
+```
+
+### Step 4
+
+Flush report after execution.
+
+```java
+@AfterSuite
+public void endReport() {
+    Reporter.endResult();
+}
+```
+
+---
+
+## 📈 Sample Reporting Flow
+
+```text
+TestNG Execution
+       │
+       ▼
+Selenium Test Execution
+       │
+       ▼
+Capture Logs
+       │
+       ▼
+Capture Screenshots
+       │
+       ▼
+Generate Single HTML Report
+       │
+       ▼
+Execution Dashboard
+```
+
+---
+
+## 🔍 Troubleshooting
+
+### Report Not Generated
+
+* Verify report path configuration.
+* Ensure write permissions exist.
+* Check Reporter initialization.
+
+### Screenshots Missing
+
+* Verify screenshot folder path.
+* Check WebDriver initialization.
+* Ensure browser remains open during capture.
+
+### Maven Build Failure
+
+```bash
+mvn clean install -U
+```
+
+---
+
+## 🤝 Contribution
+
+Contributions are welcome.
+
+Steps:
+
+1. Fork Repository
+2. Create Feature Branch
+3. Commit Changes
+4. Push Changes
+5. Create Pull Request
+
+---
+
+## 📜 License
+
+This project is licensed under the MIT License.
+
+---
+
+## 👨‍💻 Author
+
+### Vinoth Kumar
+
+QA Automation Engineer
+
+GitHub:
+https://github.com/Vinothkumar-SV
+
+---
+
+## ⭐ Support
+
+If you found this project useful:
+
+⭐ Star the repository
+
+🍴 Fork the project
+
+📢 Share it with the automation community
+
+---
+
+### Repository
+
+https://github.com/Vinothkumar-SV/SingleHtMLReport_Selenium
