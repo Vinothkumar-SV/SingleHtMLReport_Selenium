@@ -1,0 +1,8 @@
+"Epic","Feature","Story","FAILED","BROKEN","PASSED","SKIPPED","UNKNOWN"
+"LeafTaps Automation","Lead Management","Duplicate lead","0","1","0","0","0"
+"LeafTaps Automation","Lead Management","Merge leads","0","1","0","0","0"
+"LeafTaps Automation","Authentication","Invalid login validation","0","4","0","0","0"
+"LeafTaps Automation","Authentication","Valid login and logout","0","0","1","0","0"
+"LeafTaps Automation","Lead Management","Create lead","0","2","0","0","0"
+"LeafTaps Automation","Lead Management","Delete lead","0","1","0","0","0"
+"LeafTaps Automation","Lead Management","Edit lead","0","1","0","0","0"
